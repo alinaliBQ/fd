@@ -59,6 +59,14 @@ fn create_file_with_size<P: AsRef<Path>>(path: P, size_in_bytes: usize) {
     f.write_all(content.as_bytes()).unwrap();
 }
 
+#[test]
+fn test_hello_world() {
+    // -AL- hello world test
+    let msg = "Alina".to_string();
+    eprintln!("{} says: hello world", msg);
+}
+
+
 /// Simple test
 #[test]
 fn test_simple() {
